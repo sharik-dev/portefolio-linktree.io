@@ -7,12 +7,11 @@ import { downloadCvAsPdf } from '../utils/downloadCvAsPdf';
 import pfpImage from '../assets/pfp.jpg';
 import imgGuidor1 from '../assets/guidor/imageApp.png';
 import imgGuidor2 from '../assets/guidor/imageApp2.png';
-import imgMeowTube1 from '../assets/meowTube/AppHomePage.png';
-import imgMeowTube2 from '../assets/meowTube/AppSecondPage.png';
-import imgJeuDePoint1 from '../assets/jeu de point/screenshoot/iPhone 17-01_Menu.png';
-import imgJeuDePoint2 from '../assets/jeu de point/screenshoot/iPhone 17-02_Game.png';
-import imgEasyGym1 from '../assets/easygym/screen1.png';
-import imgEasyGym2 from '../assets/easygym/screen2.png';
+import { deviceShotsFor } from '../data/appstoreApps';
+
+/* Captures brutes à jour (public/shots/, `npm run shots:sync`) ; Guidor n'y est
+   pas (app d'un autre éditeur) et garde ses images d'assets. */
+const shots = (id: string, lang: 'fr' | 'en') => deviceShotsFor(id, lang).map(s => s.src);
 
 /* ─── Bilingual project data ─────────────────────────────────────── */
 const PROJECTS = [
@@ -24,7 +23,7 @@ const PROJECTS = [
       en: 'Professional iOS app for airline pilots. Real-time weather analysis, route optimization, turbulence alerts and ARINC avionics integration.'
     },
     context: { fr: 'Application professionnelle', en: 'Professional app' },
-    screenshots: [imgGuidor1, imgGuidor2],
+    screenshots: () => [imgGuidor1, imgGuidor2],
     tags: ['Swift', 'iOS', 'Aviation', 'ARINC'],
     route: '/portefolio',
   },
@@ -36,7 +35,7 @@ const PROJECTS = [
       en: 'Ad-free iOS video app without Shorts. Designed for focused viewing, with no screen-time tracking.'
     },
     context: { fr: 'Projet personnel', en: 'Personal project' },
-    screenshots: [imgMeowTube1, imgMeowTube2],
+    screenshots: (lang: 'fr' | 'en') => shots('meowtube', lang),
     tags: ['Swift', 'SwiftUI', 'AVFoundation', 'iOS'],
     route: '/portefolio',
   },
@@ -48,7 +47,7 @@ const PROJECTS = [
       en: 'Traditional Malagasy strategy game. Place your points, create smart connections, and anticipate your opponent\'s moves.'
     },
     context: { fr: 'Projet personnel', en: 'Personal project' },
-    screenshots: [imgJeuDePoint1, imgJeuDePoint2],
+    screenshots: (lang: 'fr' | 'en') => shots('jeu-de-point', lang),
     tags: ['Swift', 'SwiftUI', 'iOS'],
     route: '/portefolio',
   },
@@ -60,7 +59,7 @@ const PROJECTS = [
       en: 'Home-workout iOS app for all fitness levels. Equipment-free exercises, sets/reps/rest tracking, and detailed muscle targeting.'
     },
     context: { fr: 'Projet personnel', en: 'Personal project' },
-    screenshots: [imgEasyGym1, imgEasyGym2],
+    screenshots: (lang: 'fr' | 'en') => shots('easy-gym', lang),
     tags: ['Swift', 'SwiftUI', 'iOS'],
     route: '/portefolio',
   },
@@ -212,9 +211,9 @@ const ProfilePage: React.FC = () => {
                   {/* Screenshots scroll */}
                   <div className="flex gap-2 overflow-x-auto px-3 pt-3 pb-1 scrollbar-hide bg-[#F5F5F7] dark:bg-[#2C2C2E]"
                     onClick={e => e.preventDefault()}>
-                    {project.screenshots.map((src, idx) => (
+                    {project.screenshots(lang).map((src, idx) => (
                       <img key={idx} src={src} alt={`${project.title} screen ${idx + 1}`}
-                        className="h-48 w-auto flex-shrink-0 rounded-xl object-cover shadow-sm" />
+                        loading="lazy" className="h-48 w-auto flex-shrink-0 rounded-xl object-cover shadow-sm" />
                     ))}
                   </div>
                   <div className="p-4">

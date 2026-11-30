@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy · Mono Gym Log</title>
+<style>
+:root{--bg:#fff;--ink:#000;--muted:#555;--line:#000}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#000;--ink:#fff;--muted:#b0b0b0;--line:#fff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:32px 16px 64px}
+nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px}
+.brand{font-weight:800;font-size:20px;letter-spacing:-.01em}
+nav button{background:none;border:0;color:var(--muted);padding:12px 8px;font:600 16px system-ui;cursor:pointer}
+html[lang=en] nav button[data-b=en],html[lang=fr] nav button[data-b=fr]{color:var(--ink);text-decoration:underline}
+h1{font-size:40px;line-height:1.05;margin:0 0 16px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:20px;margin:28px 0 6px;padding-top:14px;border-top:1.5px solid var(--line)}
+p,li{color:var(--muted)} b{color:var(--ink)} a{color:var(--ink)}
+[data-l]{display:none} html[lang=en] [data-l=en],html[lang=fr] [data-l=fr]{display:block}
+</style>
+</head>
+<body><main>
+<nav><span class="brand">Mono</span><span><button data-b="en" onclick="setL('en')">EN</button><button data-b="fr" onclick="setL('fr')">FR</button></span></nav>
+<div data-l="en">
+<h1>Privacy policy</h1>
+<p>Mono is a gym workout log by Sharik Mohamed. <b>We collect no data.</b> There is no account, no advertising, no analytics and no tracking. Nothing you enter in the app is sent to us.</p>
+<h2>Your workouts</h2>
+<p>Exercises, weights, reps, sessions and settings are saved on your device only. Deleting the app deletes them.</p>
+<h2>Location</h2>
+<p>Location is optional. If you allow it, the app uses it for two things, both on your device:</p>
+<ul>
+<li>showing where you are on the map when you place your gym;</li>
+<li>with the “Always” permission, letting iOS tell the app when you arrive at or leave a gym you saved, so that the visit is timed without opening the app.</li>
+</ul>
+<p>The position of your gyms and the times of your visits are stored on your device. <b>Your location never leaves your phone</b>: we do not receive it, and it is not shared with anyone. You can turn location off at any time in iOS Settings; the log keeps working.</p>
+<h2>Map and search</h2>
+<p>The map and the gym or address search are provided by Apple Maps. What you type in the search field and the area shown on the map are sent to Apple to return results, under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. We receive none of it.</p>
+<h2>Notifications</h2>
+<p>The arrival notification is created on your device. No push server is involved.</p>
+<h2>Children</h2>
+<p>The app is not directed at children and collects no data from anyone.</p>
+<h2>Contact</h2>
+<p><a href="mailto:sharikmohamed8@gmail.com">sharikmohamed8@gmail.com</a></p>
+<p>Last updated: November 30, 2026.</p>
+</div>
+<div data-l="fr">
+<h1>Politique de confidentialité</h1>
+<p>Mono est un carnet de musculation de Sharik Mohamed. <b>Nous ne collectons aucune donnée.</b> Ni compte, ni publicité, ni statistiques, ni pistage. Rien de ce que vous saisissez dans l'app ne nous est envoyé.</p>
+<h2>Vos séances</h2>
+<p>Exercices, poids, répétitions, séances et réglages sont enregistrés uniquement sur votre appareil. Supprimer l'app les supprime.</p>
+<h2>Position</h2>
+<p>La position est facultative. Si vous l'autorisez, l'app s'en sert pour deux choses, toutes deux sur votre appareil :</p>
+<ul>
+<li>afficher où vous êtes sur la carte quand vous placez votre salle ;</li>
+<li>avec l'autorisation « Toujours », laisser iOS prévenir l'app quand vous arrivez dans une salle enregistrée ou la quittez, pour chronométrer la visite sans ouvrir l'app.</li>
+</ul>
+<p>L'emplacement de vos salles et les horaires de vos visites sont rangés sur votre appareil. <b>Votre position ne quitte jamais votre téléphone</b> : nous ne la recevons pas et elle n'est partagée avec personne. Vous pouvez couper la position à tout moment dans les Réglages d'iOS ; le carnet continue de fonctionner.</p>
+<h2>Carte et recherche</h2>
+<p>La carte et la recherche de salle ou d'adresse sont fournies par Apple Plans. Ce que vous tapez dans le champ de recherche et la zone affichée sur la carte sont envoyés à Apple pour obtenir les résultats, selon la <a href="https://www.apple.com/legal/privacy/fr-ww/">politique de confidentialité d'Apple</a>. Nous n'en recevons rien.</p>
+<h2>Notifications</h2>
+<p>La notification d'arrivée est créée sur votre appareil. Aucun serveur de notifications n'intervient.</p>
+<h2>Enfants</h2>
+<p>L'app ne s'adresse pas aux enfants et ne collecte de données sur personne.</p>
+<h2>Contact</h2>
+<p><a href="mailto:sharikmohamed8@gmail.com">sharikmohamed8@gmail.com</a></p>
+<p>Dernière mise à jour : 30 novembre 2026.</p>
+</div>
+</main>
+<script>
+function setL(l){document.documentElement.lang=l;try{localStorage.setItem('lang',l)}catch(e){}}
+var s=null;try{s=localStorage.getItem('lang')}catch(e){}
+setL(s||((navigator.language||'en').toLowerCase().indexOf('fr')===0?'fr':'en'));
+</script>
+</body></html>

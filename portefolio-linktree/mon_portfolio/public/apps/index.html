@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Apps and games · Sharik Mohamed</title>
+<meta name="description" content="Every iPhone app and game by Sharik Mohamed.">
+<link rel="canonical" href="https://sharik.fr/apps/">
+<style>
+:root{color-scheme:light dark;--bg:#F3F1EC;--ink:#1B1A17;--muted:#625E55;--line:#DAD6CB;--card:#FFFEFB;--btn:#1B1A17;--btnink:#FFFEFB}
+@media (prefers-color-scheme:dark){:root{--bg:#131311;--ink:#F3F1EA;--muted:#A7A398;--line:#302F2A;--card:#1D1C19;--btn:#F3F1EA;--btnink:#131311}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 -apple-system,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:720px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) 20px calc(48px + env(safe-area-inset-bottom))}
+h1{font-size:30px;line-height:1.15;letter-spacing:-.02em;margin:0 0 24px;text-wrap:balance}
+h2{font-size:20px;letter-spacing:-.01em;margin:36px 0 4px}
+p{margin:0}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+a:focus-visible{outline:3px solid #2F7BD8;outline-offset:3px;border-radius:12px}
+img{display:block;background:var(--line);object-fit:cover}
+.top{display:grid;grid-template-columns:104px 1fr;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:18px}
+.top img{width:104px;height:104px;border-radius:24px}
+.top b{display:block;font-size:21px;line-height:1.2;letter-spacing:-.01em;margin-bottom:4px}
+.top p{color:var(--muted);font-size:16px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.top .go{grid-column:1/-1;background:var(--btn);color:var(--btnink);text-align:center;font-weight:600;border-radius:14px;padding:13px}
+.list{display:grid;grid-template-columns:1fr}
+.row{display:grid;grid-template-columns:60px 1fr;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);min-width:0}
+.row img{width:60px;height:60px;border-radius:14px}
+.row b{display:block;font-size:17px;line-height:1.25}
+.row p{color:var(--muted);font-size:15px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.row:active,.top:active{opacity:.6}
+@media (min-width:640px){.list{grid-template-columns:1fr 1fr;column-gap:28px}}
+footer{margin-top:36px;color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;gap:4px 20px}
+footer a{padding:10px 0;text-decoration:underline;text-underline-offset:3px}
+</style>
+</head>
+<body><main>
+<h1 id="h"></h1>
+<div id="top"></div>
+<section id="apps" hidden><h2></h2><div class="list"></div></section>
+<section id="games" hidden><h2></h2><div class="list"></div></section>
+<footer><a id="sup" href="/support/"></a><a id="pri" href="/privacy/"></a></footer>
+<noscript><p><a href="https://apps.apple.com/developer/id1816768480">App Store</a></p></noscript>
+</main>
+<script>
+(() => {
+  const DEV = '1816768480', q = new URLSearchParams(location.search);
+  const T = {
+    en: ['More apps and games from the same maker', 'Apps', 'Games', 'View on the App Store', 'Support', 'Privacy'],
+    fr: ['Les autres apps et jeux du même créateur', 'Apps', 'Jeux', 'Voir sur l’App Store', 'Assistance', 'Confidentialité'],
+    es: ['Más apps y juegos del mismo creador', 'Apps', 'Juegos', 'Ver en el App Store', 'Ayuda', 'Privacidad'],
+    de: ['Weitere Apps und Spiele vom selben Entwickler', 'Apps', 'Spiele', 'Im App Store ansehen', 'Hilfe', 'Datenschutz'],
+    pt: ['Mais apps e jogos do mesmo criador', 'Apps', 'Jogos', 'Ver na App Store', 'Suporte', 'Privacidade'],
+  };
+  const full = (q.get('lang') || navigator.language || 'en').replace('_', '-');
+  const lang = T[full.slice(0, 2).toLowerCase()] ? full.slice(0, 2).toLowerCase() : 'en';
+  const region = ((full.match(/-([A-Za-z]{2})$/) || [])[1] || { en: 'us', fr: 'fr', es: 'es', de: 'de', pt: 'br' }[lang]).toLowerCase();
+  const home = { en: 'us', fr: 'fr', es: 'es', de: 'de', pt: 'br' }[lang];
+  const from = (q.get('from') || '').toLowerCase().replace(/[^a-z0-9.-]/g, '').slice(0, 80);
+  const t = T[lang], $ = (s) => document.querySelector(s);
+  document.documentElement.lang = lang;
+  $('#h').textContent = t[0]; $('#apps h2').textContent = t[1]; $('#games h2').textContent = t[2]; $('#sup').textContent = t[4]; $('#pri').textContent = t[5];
+
+  const el = (tag, o, ...kids) => { const n = Object.assign(document.createElement(tag), o); n.append(...kids); return n; };
+  const line = (s) => { const one = (s || '').split('\n')[0].replace(/\s+/g, ' ').trim(); const m = one.match(/^.{20,}?[.!?](?=\s|$)/); return m ? m[0] : one; };
+  // Une app vue dans un autre pays que celui du téléphone : l'App Store ouvre tout seul la bonne boutique.
+  const link = (a, promo) => { const u = `https://apps.apple.com/app/id${a.id}`; return promo.campaign ? `${u}?pt=${promo.campaign}&ct=${encodeURIComponent('more-' + (from || 'web').slice(-34))}&mt=8` : u; };
+
+  function show(apps, promo) {
+    // from = identifiant de bundle de l'app d'origine (ou identifiant App Store) : elle n'est pas montrée à ceux qui l'ont déjà.
+    const self = apps.find((a) => from && (a.id === from || a.bundle === from))?.id || '';
+    const hide = new Set((promo.hide || []).map(String).concat(self));
+    const rank = new Map((promo.first || []).map((id, i) => [String(id), i]));
+    const list = apps.filter((a) => !hide.has(a.id)).sort((a, b) => (rank.get(a.id) ?? 999) - (rank.get(b.id) ?? 999) || (b.date > a.date ? 1 : -1));
+    const want = [...(promo.feature?.[self] || []), ...(promo.feature?.default || [])].map(String);
+    const top = want.map((id) => list.find((a) => a.id === id)).find(Boolean) || list[0];
+    const pic = (a) => el('img', { src: a.icon, alt: '', loading: 'lazy' });
+    $('#top').replaceChildren(...(top ? [el('a', { className: 'top', href: link(top, promo) }, pic(top), el('div', {}, el('b', { textContent: top.name }), el('p', { textContent: top.line })), el('span', { className: 'go', textContent: t[3] }))] : []));
+    for (const [k, game] of [['#apps', false], ['#games', true]]) {
+      const l = list.filter((a) => a !== top && a.game === game);
+      $(k).hidden = !l.length;
+      $(k + ' .list').replaceChildren(...l.map((a) => el('a', { className: 'row', href: link(a, promo) }, pic(a), el('div', {}, el('b', { textContent: a.name }), el('p', { textContent: a.line })))));
+    }
+  }
+
+  const apple = async (country) => {
+    const r = await fetch(`https://itunes.apple.com/lookup?id=${DEV}&entity=software&limit=200&country=${country}&lang=${lang}_${home}`, { signal: AbortSignal.timeout(6000) });
+    const d = (await r.json()).results.filter((a) => a.wrapperType === 'software');
+    if (!d.length) throw new Error('vide');
+    return d.map((a) => ({ id: String(a.trackId), bundle: a.bundleId.toLowerCase(), name: a.trackName, line: line(a.description), icon: a.artworkUrl512.replace(/\/\d+x\d+bb/, '/256x256bb'), game: String(a.primaryGenreId) === '6014', date: a.releaseDate }));
+  };
+  (async () => {
+    const json = (f) => fetch(f, { cache: 'no-cache' }).then((r) => r.json());
+    const promo = await json('promo.json').catch(() => ({}));
+    let live = false;
+    json('apps.json').then((a) => { if (!live) show(a, promo); }).catch(() => {});
+    const apps = await apple(region).catch(() => apple(home)).catch(() => null);
+    if (apps) { live = true; show(apps, promo); }
+  })();
+})();
+</script>
+</body></html>

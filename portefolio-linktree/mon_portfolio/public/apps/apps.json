@@ -1,0 +1,254 @@
+[
+ {
+  "id": "6801350476",
+  "name": "Military Army Runner 2026",
+  "line": "Turn a handful of soldiers into an army of tanks, bazookas and helicopters.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/b7/27/dfb72782-ae44-e869-21db-d6e5d4bf0cb0/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg",
+  "game": true,
+  "date": "2026-08-18T07:00:00Z",
+  "bundle": "com.sharik.crowdrush"
+ },
+ {
+  "id": "6760180650",
+  "name": "Meowstop: Shorts Blocker",
+  "line": "Short videos are built to keep you scrolling.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/91/fd/ed91fde5-411d-dc3d-28ff-cd8e47efd87c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+  "game": false,
+  "date": "2026-03-18T07:00:00Z",
+  "bundle": "sharik.no-short-video"
+ },
+ {
+  "id": "6798837070",
+  "name": "Salinou: Quran App Blocker",
+  "line": "Your apps stay closed until you read the Qur'an.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/f1/67/ccf167b9-5378-9d16-fecc-84937c47387b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.jpg",
+  "game": false,
+  "date": "2026-08-22T07:00:00Z",
+  "bundle": "com.salat"
+ },
+ {
+  "id": "6786755599",
+  "name": "War Strategy: Military Tactics",
+  "line": "Strategic Wars is a turn-based tactics game in the spirit of the classics: capture cities and factories, produce units with the funds they generate, and out-maneuver your opponent on a 3D battlefield.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/28/50/722850b0-ef88-6f20-41da-7b8b33d07248/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg",
+  "game": true,
+  "date": "2026-07-16T07:00:00Z",
+  "bundle": "com.sharik.pixeltactics"
+ },
+ {
+  "id": "6819831893",
+  "name": "Salsa Steps: Rhythm & Wiki",
+  "line": "Learn salsa one count at a time.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/6d/96/8f6d96e6-c03d-dbdb-5dfc-94bb528e925f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.jpg",
+  "game": false,
+  "date": "2026-10-07T07:00:00Z",
+  "bundle": "com.sharik.salsa"
+ },
+ {
+  "id": "6824072258",
+  "name": "Wordiko: Learn English Games",
+  "line": "Learn English by playing.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/50/86/5d508624-08bb-c625-eda5-b22e0e390c0c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.jpg",
+  "game": false,
+  "date": "2026-10-20T07:00:00Z",
+  "bundle": "com.gamifylearningenglish"
+ },
+ {
+  "id": "6760481474",
+  "name": "Islamic Daily Quote",
+  "line": "This app delivers daily Islamic inspiration directly to your phone through carefully selected quotes from authentic hadith and uplifting Islamic messages.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/dc/93/c8dc93d4-ce58-4f1e-8731-4ab4fce5c8e9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+  "game": false,
+  "date": "2026-03-17T07:00:00Z",
+  "bundle": "sharik.islam-quote"
+ },
+ {
+  "id": "6761538853",
+  "name": "Home Sport Coach",
+  "line": "Home Sport Coach is the coach in your pocket for working out at home, with no gym and no equipment.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/bf/66/acbf66ad-342e-a7be-c755-f441819b25ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+  "game": false,
+  "date": "2026-04-03T07:00:00Z",
+  "bundle": "sharik.easygym"
+ },
+ {
+  "id": "6841138540",
+  "name": "Mono: Minimal Gym Workout Log",
+  "line": "Mono is a gym log with almost no interface.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/3a/2a/7f3a2ab6-5900-40df-f07e-d09cc4f711b7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.jpg",
+  "game": false,
+  "date": "2026-12-02T08:00:00Z",
+  "bundle": "com.sporttracker"
+ },
+ {
+  "id": "6834633674",
+  "name": "Draw Your Family: Kids Art",
+  "line": "Your child's drawings, right on your Home Screen.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/ae/c9/6baec987-ce93-9e4a-f729-cfc3f23a0d8a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+  "game": false,
+  "date": "2026-12-01T08:00:00Z",
+  "bundle": "com.sharik.doodlenest"
+ },
+ {
+  "id": "6838491013",
+  "name": "Immy: Language Immersion Video",
+  "line": "Language immersion is how you learned your first language: by listening to real people.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/b5/63/e9b56389-c2ad-b9c0-ab87-1a09c49d64de/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.jpg",
+  "game": false,
+  "date": "2026-11-30T08:00:00Z",
+  "bundle": "com.learnbyvideo"
+ },
+ {
+  "id": "6791636773",
+  "name": "DuoBook: Addicted to Reading",
+  "line": "DuoBook turns your PDF library into a daily reading habit.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/75/9f/9e759f2e-8f81-08bc-302e-79476b419221/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+  "game": false,
+  "date": "2026-07-20T07:00:00Z",
+  "bundle": "sharik.duobook"
+ },
+ {
+  "id": "6761615625",
+  "name": "online strategy dot war",
+  "line": "Découvrez un jeu de points traditionnel malgache qui allie simplicité et profondeur stratégique.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/ff/25/10ff25de-a0f4-95b5-c75b-8ca36771542f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+  "game": true,
+  "date": "2026-04-03T07:00:00Z",
+  "bundle": "sharik.jeu-de-point"
+ },
+ {
+  "id": "6781363751",
+  "name": "English Vocabulary Widget",
+  "line": "Build your English vocabulary without even opening the app: a new English word and its French translation appear on your screen every hour.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/66/da/8c66da68-e7b4-5efc-5aff-ecfa0bd95a80/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+  "game": false,
+  "date": "2026-06-19T07:00:00Z",
+  "bundle": "com.vocabularybysharik"
+ },
+ {
+  "id": "6798384489",
+  "name": "Clutch Lab: Esports Trainer",
+  "line": "Clutch Lab trains the mechanics of competitive games, one at a time, with everything else taken away.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/a6/eb/e7a6ebd3-acae-07cc-2c19-da1d9551d79f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg",
+  "game": true,
+  "date": "2026-09-15T07:00:00Z",
+  "bundle": "com.sharik.mobatrainer"
+ },
+ {
+  "id": "6796000489",
+  "name": "Magic Tower Draw",
+  "line": "Two walking castles face each other.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/9e/2b/549e2bbd-e8a2-50de-c2eb-d1bf430f731c/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg",
+  "game": true,
+  "date": "2026-10-30T07:00:00Z",
+  "bundle": "com.sharik.magictower3d"
+ },
+ {
+  "id": "6794597550",
+  "name": "TerraFocus: Focus Timer",
+  "line": "Your focus is the only thing that grows here.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/40/4d/23404dd3-4edb-73ae-bee6-fa7e90f85baf/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg",
+  "game": false,
+  "date": "2026-08-26T07:00:00Z",
+  "bundle": "com.sharik.terrafocus"
+ },
+ {
+  "id": "6846476698",
+  "name": "Dead Bridge: Zombie Runner",
+  "line": "The bridge is full of them.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/ba/9a/34ba9a0d-9fff-eb5d-470f-b99d3e0f9ab8/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/256x256bb.jpg",
+  "game": true,
+  "date": "2026-12-12T08:00:00Z",
+  "bundle": "com.sharik.deadbridge"
+ },
+ {
+  "id": "6839494891",
+  "name": "PureSocial: All Chats, No Feed",
+  "line": "PureSocial turns your social apps back into what they were meant to be: a way to reach the people you care about — without the endless scroll.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/d1/46/f3d146c1-8a59-12f4-8324-fcf2a18ee7c0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+  "game": false,
+  "date": "2026-11-29T08:00:00Z",
+  "bundle": "com.sharik.puresocial"
+ },
+ {
+  "id": "6844270842",
+  "name": "Ember Night: Forest Survival",
+  "line": "Light your torch and brace yourself for ten nights alone in the woods!",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/4c/e6/514ce6e8-4839-1edf-46bd-416e3d7dfdb7/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/256x256bb.jpg",
+  "game": true,
+  "date": "2026-12-07T08:00:00Z",
+  "bundle": "com.sharik.embernight"
+ },
+ {
+  "id": "6845823826",
+  "name": "Peek-a-Grade",
+  "line": "Test day. You didn't study.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/3f/43/b03f43ea-4ad6-16a5-8543-83072a33e660/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/256x256bb.jpg",
+  "game": true,
+  "date": "2026-12-11T08:00:00Z",
+  "bundle": "com.sharik.peekagrade"
+ },
+ {
+  "id": "6844262577",
+  "name": "Egg Orbit: Cosmic Cuties",
+  "line": "Launch your egg to the stars and hatch the cutest, silliest pets in the galaxy!",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/f5/1a/54f51a2e-0175-99c7-a2e5-c4d2027a32a7/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/256x256bb.jpg",
+  "game": true,
+  "date": "2026-12-07T08:00:00Z",
+  "bundle": "com.sharik.eggorbit"
+ },
+ {
+  "id": "6832665507",
+  "name": "Rabbit Party 100 Games Offline",
+  "line": "Rabbit Party is a party box of nearly 100 mini-games starring plush bunnies.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/8a/cc/fe8acccb-7f64-d029-5bcf-e1de172a0013/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg",
+  "game": true,
+  "date": "2026-12-07T08:00:00Z",
+  "bundle": "com.sharik.rabbitparty"
+ },
+ {
+  "id": "6845823920",
+  "name": "Sproutstorm",
+  "line": "The valley has faded to paper and ink.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/53/6f/95536f6d-281d-24db-0407-a5207d860680/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/256x256bb.jpg",
+  "game": true,
+  "date": "2026-12-11T08:00:00Z",
+  "bundle": "com.sharik.sproutstorm"
+ },
+ {
+  "id": "6841414024",
+  "name": "Boxe: Boxing Coach & Timer",
+  "line": "Boxe puts a boxing coach in your pocket.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/39/cc/b739ccd4-32b3-333d-14ff-8a3676fe8301/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.jpg",
+  "game": false,
+  "date": "2026-12-02T08:00:00Z",
+  "bundle": "com.sharik.boxe"
+ },
+ {
+  "id": "6846599383",
+  "name": "Murder Sudoku: Bug Hotel",
+  "line": "A guest is dead at the Bug Hotel.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/af/18/5faf18e1-a39f-2e9d-8e12-0ec805b3cf4b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+  "game": true,
+  "date": "2026-12-13T22:14:55Z",
+  "bundle": "com.sharik.bughotel"
+ },
+ {
+  "id": "6834720283",
+  "name": "Cheap Flights: Self Transfer",
+  "line": "Cheap flights often hide in plain sight: two flights on separate tickets can cost far less than one ticket.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/85/31/42853148-9577-d715-b9a5-64dedf0f1064/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.jpg",
+  "game": false,
+  "date": "2026-11-14T08:00:00Z",
+  "bundle": "com.selftransfer.app"
+ },
+ {
+  "id": "6845823824",
+  "name": "Fathomline: One-Thumb Dive",
+  "line": "Fathomline is a calm, one-thumb diving game about going a little deeper every time.",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/c0/59/f3c059c5-7815-989e-1606-fca2ee9d98f5/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/256x256bb.jpg",
+  "game": true,
+  "date": "2026-12-11T08:00:00Z",
+  "bundle": "com.sharik.fathomline"
+ }
+]

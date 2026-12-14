@@ -1,0 +1,23 @@
+{
+  "_": "Ordre et mise en avant de https://sharik.fr/apps/ : modifiable sans mettre à jour les apps. Les apps ouvrent la page avec ?from=<leur identifiant de bundle>. `feature` = l'app montrée en grand, selon l'identifiant App Store de l'app d'origine (la première de la liste qui est en vente ; sinon `default`). `first` = ordre de la liste, `hide` = apps à ne pas montrer, `campaign` = numéro de fournisseur Apple (`pt`) : chaque clic est alors compté dans App Analytics sous « more-<bundle> ». Toute nouvelle app en vente s'ajoute seule à la page.",
+  "campaign": "127833894",
+  "feature": {
+    "default": [6760180650, 6824072258, 6798837070],
+    "6760180650": [6839494891, 6794597550],
+    "6839494891": [6760180650, 6794597550],
+    "6794597550": [6760180650, 6839494891],
+    "6798837070": [6760180650, 6760481474],
+    "6760481474": [6798837070],
+    "6824072258": [6781363751, 6838491013],
+    "6781363751": [6824072258, 6838491013],
+    "6838491013": [6824072258, 6781363751],
+    "6841414024": [6841138540, 6761538853],
+    "6841138540": [6841414024, 6761538853],
+    "6761538853": [6841414024, 6841138540],
+    "6801350476": [6786755599, 6846476698],
+    "6786755599": [6801350476, 6761615625],
+    "6846476698": [6801350476, 6844270842]
+  },
+  "first": [6760180650, 6824072258, 6798837070, 6838491013, 6841414024, 6801350476, 6786755599, 6846476698, 6844270842, 6846599383],
+  "hide": []
+}

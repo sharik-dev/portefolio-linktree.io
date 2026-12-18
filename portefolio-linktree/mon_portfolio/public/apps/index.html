@@ -29,6 +29,10 @@ img{display:block;background:var(--line);object-fit:cover}
 .row p{color:var(--muted);font-size:15px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .row:active,.top:active{opacity:.6}
 @media (min-width:640px){.list{grid-template-columns:1fr 1fr;column-gap:28px}}
+.chatbar{display:flex;gap:10px;margin:0 0 18px}
+.chatbar a{flex:1;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.chatbar b{display:block;font-size:16px}
+.chatbar small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--muted);font-size:14px}
 footer{margin-top:36px;color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;gap:4px 20px}
 footer a{padding:10px 0;text-decoration:underline;text-underline-offset:3px}
 </style>
@@ -96,6 +100,18 @@ footer a{padding:10px 0;text-decoration:underline;text-underline-offset:3px}
     const apps = await apple(region).catch(() => apple(home)).catch(() => null);
     if (apps) { live = true; show(apps, promo); }
   })();
+
+  // Sharik seulement (son login Google) : chat de l'app d'où il vient, avec l'état de sa dernière demande, et le Studio.
+  // Pour les autres visiteurs, /retours/api/ répond 401 et la page ne change pas.
+  fetch('/retours/api/threads', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((d) => {
+    if (!d) return;
+    const b = /^\d+$/.test(from) ? (d.stats?.apps || []).find((a) => a.id === from)?.bundle.toLowerCase() : from;
+    const m = b && d.last[b], ST = { new: '⏳ Reçu', queued: '📋 En file', waiting: '⏸️ En attente', doing: '🛠️ En cours', sent: '🚀 Envoyé à Apple', live: '✅ En ligne', replied: '💬 Répondu', blocked: '⛔ Bloqué' };
+    const box = (href, title, note) => el('a', { href }, el('b', { textContent: title }), note ? el('small', { textContent: note }) : '');
+    $('#top').before(el('nav', { className: 'chatbar' },
+      ...(b ? [box(`/retours/?app=${encodeURIComponent(b)}`, '💬 Retour sur cette app', m ? `${ST[m.state] || m.state}${/blocked|waiting/.test(m.state) && m.reply ? ` : ${m.reply}` : ''}` : 'Ce que tu écris part en mise à jour')] : []),
+      box('/retours/', '📊 Studio', 'Chiffres, revenus, stratégie')));
+  }).catch(() => {});
 })();
 </script>
 </body></html>
